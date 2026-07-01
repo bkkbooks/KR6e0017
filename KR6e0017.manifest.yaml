@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6e0017/v1
+canonical_location: https://kanripo.org/bkk/KR6e0017/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴經疏科
+  identifiers:
+    alt_id:
+    - U222n1418
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/U/U222/U222n1418.xml
+    old_id: U222n1418
+  edition:
+    short: bkk
+editions:
+- short: 洪武
+  label: 洪武
+  source_xml_id: wit.orig
+- short: U
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0017_000.yaml, hash: 'sha256:136af79a1b63ec9e45d0ba392d6cf7c57f2a1623f3b8e474a633fcab2b217622'}
+  - {seq: 1, filename: KR6e0017_001.yaml, hash: 'sha256:1e9b67c3bf74e49f59c7858c18ea2b5cf7abf8e6e75a7750990a26f9de9ed20d'}
+  - {seq: 2, filename: KR6e0017_002.yaml, hash: 'sha256:532eae52df808490ff51629edfd4abc3d0046a9b50a807e660a30094cb838c5f'}
+  - {seq: 3, filename: KR6e0017_003.yaml, hash: 'sha256:4d4314a71cebe45a8f97231bff6ccf70f4ef666a8523892d868cdbc918082c15'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0017_001.markers.yaml, hash: 'sha256:ce2e427ef1db677fc98a964a2baa6696a23d29b94147c408ea44435fd9a63403'}
+  - {seq: 2, role: markers, filename: assets/KR6e0017_002.markers.yaml, hash: 'sha256:bbef2273f22d1025f1966d63e66dd945d14a2d741dc2a36b12cd1e52f70c024c'}
+  - {seq: 3, role: markers, filename: assets/KR6e0017_003.markers.yaml, hash: 'sha256:d6b647f7272e2b3b81cb88ef2844207bc4ffb93b2fe57b03625755863dec27fe'}
+table_of_contents: []
+hash: sha256:f2a4b49de3820ac6f99c2fa577018ddc066b82d634f28fd495d773b786e8f924
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

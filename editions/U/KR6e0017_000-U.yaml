@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0017/u/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經疏科
+  edition:
+    short: u
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/U/U222/U222n1418.xml
+    old_id: U222n1418
+hash: sha256:136af79a1b63ec9e45d0ba392d6cf7c57f2a1623f3b8e474a633fcab2b217622
